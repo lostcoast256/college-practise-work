@@ -1,0 +1,42 @@
+{% extends "template.html" %}
+{% block link %}
+<link rel="stylesheet" href="{{ url_for('static', filename='src/package.css') }}">
+{% endblock %}
+{% block content %}
+        {% if package_name %}
+        <section class="package-basic">
+            <table class="package-basic-info">
+                <tbody>
+                <tr class="package-table-row">
+                    <th>Language</th>
+                    <td>language</td>
+                </tr>
+                <tr class="package-table-row">
+                    <th>Repository</th>
+                    <td><a href="">link</a></td>
+                </tr>
+                <tr class="package-table-row">
+                    <th>Docs</th>
+                    <td>N/A</td>
+                </tr>
+                </tbody>
+            </table>    
+        </section>
+        <section>
+            <h1>{{ package_name }}</h1>
+            <div class="tags">
+                <a href="" class="tag-pill">foo</a>
+                <a href="" class="tag-pill">bar</a>
+            </div>
+            <p>{% if package_description %}
+                {{ package_description }} {%else%} No information was provided for this package. {% endif %}
+            </p>
+        </section>
+        {% else %}
+        <h2>Unable to find the package you are looking for.</h2>
+        <p>This may be due to a typo, or the package does not exist.</p>
+        <p>If you believe it's a mistake, you can <a href="">suggest a package</a>.</p>
+        {% endif %}
+</body>
+</html>
+{% endblock %}

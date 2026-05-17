@@ -1,0 +1,39 @@
+{% extends "template.html" %}
+{%block content %}
+<section class="news">
+            <h2>News</h2>
+            <article>
+                <h3>New function: release</h3>
+                <p>New filters<a href="">Read more...</a></p>
+            </article>
+            <article>
+                <h3>Launch of YAPdb</h3>
+                <p>We had a rough start, but it's currently stable <a href="">Read more...</a></p>
+            </article>
+        </section>
+        <section class="browse">
+            <h2>Browse packages</h2>
+            <div>
+            <input class="search-input" type="text" name="query" id="search-query" placeholder="Search for package">
+            <button class="search-button">Search</button>
+            </div>
+            <div class="card-container">
+                <div class="card-item">
+                    <h3>Javascript</h3>
+                    <p>{number} of packages indexed.</p>
+                    <a href="" class="explore">Explore</a>
+                </div>
+                <div class="card-item">
+                    <h3>Python</h3>
+                    <p>{number} of packages indexed.</p>
+                    <a href="" class="explore">Explore</a>
+                </div>
+                <div class="card-item">
+                    <h3>NOTICE</h3>
+                    <p>Demo project. Please visit current database page instead</p>
+                    <a href="" class="explore">Browse available</a>
+                </div>
+            </div>
+        </section>
+        <section class="adspace">category-appropriate ads</section>
+{% endblock %}

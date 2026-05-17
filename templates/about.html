@@ -1,0 +1,12 @@
+{% extends "template.html" %}
+{%block style%}
+main { display: block }
+.logofull { max-width: 450px; }
+{%endblock%}
+{% block content %}
+<section>
+<p>YAPdb. is a community built package information aggreator to ease one of the first steps of development.</p>
+<p>We only host simple information of the package and categorise them by language and their job. We do not host docs or source files.</p>
+<img class="logofull" src="{{ url_for('static', filename='src/yapfull.png') }}" alt="">
+</section>
+{% endblock %}

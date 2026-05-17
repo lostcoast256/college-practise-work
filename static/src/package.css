@@ -1,0 +1,47 @@
+@import url('./style.css');
+
+
+main {
+    display: flex;
+    justify-content: left;
+    align-content: center;
+    padding: 20px;
+    width: 50%;
+    margin: 80px auto;
+}
+
+.tags {display: flex; display: row; gap: 10px;}
+.tag-pill {
+    background: #babafe;
+    color: #30304c !important;
+    text-decoration: none;
+    font-size: small;
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+
+.package-basic {
+    width: 250px;
+    padding-top: 40px;
+}
+
+.package-basic-info {
+    width: 100%;
+    border: none;
+    border-spacing: 0;
+    tbody>*:nth-child(2n) {
+        background: #30304c;
+    }
+}
+
+.package-table-row {
+    &>* { border: none; padding: 0.4rem 0.2rem; }
+    &>th {
+        color: #e1e1fe;
+        text-align: left;
+    }
+    &>td {
+        color: #babafe;
+        text-align: right;
+    }
+}

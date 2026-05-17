@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='src/style.css') }}">
+    <title>Document</title>
+    {% block link %}
+    {% endblock %}
+    <style>
+    {%block style%}
+    {%endblock%}
+    </style>
+</head>
+<body>
+    <header class="header-static">
+        <img src="{{ url_for('static', filename='src/logo.svg') }}" alt="YAPdb" class="logo" onClick="window.location.href='/'">
+        <nav class="nav">
+                <a href="" class="nav-link">Search</a>
+                <a href="/about" class="nav-link">About</a>
+                <a href="" class="nav-link">FAQ</a>
+                <a href="" class="nav-link">Log in</a>
+        </nav>
+    </header>
+    <main>
+        {%block content%}
+        {% endblock %}
+    </main>
+    <footer>
+        <ul>YAPdb
+            <li>legal</li>
+            <li>donate</li>
+        </ul>
+    </footer>
+    </main>
+</body>
+</html>
